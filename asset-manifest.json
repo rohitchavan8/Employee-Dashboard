@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Employee-Dashboard/static/css/main.4f77eb2f.css",
+    "main.js": "/Employee-Dashboard/static/js/main.e4ce5b41.js",
+    "index.html": "/Employee-Dashboard/index.html",
+    "main.4f77eb2f.css.map": "/Employee-Dashboard/static/css/main.4f77eb2f.css.map",
+    "main.e4ce5b41.js.map": "/Employee-Dashboard/static/js/main.e4ce5b41.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f77eb2f.css",
+    "static/js/main.e4ce5b41.js"
+  ]
+}
